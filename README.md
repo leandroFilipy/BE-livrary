@@ -134,7 +134,7 @@ Consolidar conhecimentos em desenvolvimento backend Java, estruturação de API 
 
 ## 👨‍💻 Desenvolvedor
 
-Desenvolvido com dedicação por 💻✨  
+Desenvolvido com dedicação por Leandro💻✨  
 
 ---
 
